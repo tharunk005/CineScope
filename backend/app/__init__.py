@@ -1,0 +1,1 @@
+"""CineScope backend application package."""
